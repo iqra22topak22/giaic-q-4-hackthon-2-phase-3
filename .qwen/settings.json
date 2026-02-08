@@ -1,0 +1,19 @@
+{
+  "model": {
+    "name": "coder-model",
+    "generationConfig": {
+      "timeout": 60000000,
+      "stream": false
+    }
+  },
+  "security": {
+    "auth": {
+      "selectedType": "qwen-oauth"
+    }
+  },
+  "$version": 2,
+  "ide": {
+    "enabled": true,
+    "hasSeenNudge": true
+  }
+}

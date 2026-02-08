@@ -1,0 +1,6 @@
+{
+  "contentGenerator": {
+    "timeout": 180000,
+    "stream": true
+  }
+}
